@@ -37,7 +37,7 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: rgba(155,93,229,0.1);
+  background: rgba(232, 93, 150,0.1);
   border: 1px solid var(--c-panel-border);
   display: flex;
   align-items: center;
@@ -45,7 +45,7 @@
   color: var(--c-bio-gold);
   transition: border-color 0.4s var(--ease-out);
 }
-.wish-card.is-visible:hover .wish-card__icon { border-color: rgba(255, 215, 106, 0.4); }
+.wish-card.is-visible:hover .wish-card__icon { border-color: rgba(255, 146, 190, 0.4); }
 
 .wish-card__icon svg { width: 21px; height: 21px; }
 
@@ -62,7 +62,7 @@
   right: var(--sp-4);
   font-family: var(--font-display);
   font-size: 2.8rem;
-  color: rgba(255,215,106,0.13);
+  color: rgba(255, 146, 190,0.13);
   line-height: 1;
   pointer-events: none;
 }

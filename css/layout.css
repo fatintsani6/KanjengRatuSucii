@@ -37,7 +37,7 @@
 .ocean-glow--1 {
   width: 30vw; height: 30vw;
   min-width: 360px; min-height: 360px; max-width: 560px; max-height: 560px;
-  background: radial-gradient(circle, rgba(155, 93, 229, 0.26), transparent 70%);
+  background: radial-gradient(circle, rgba(232, 93, 150, 0.26), transparent 70%);
   top: 6%; left: -6%;
   animation: oceanGlowDrift1 24s var(--ease-in-out) infinite;
 }
@@ -45,7 +45,7 @@
 .ocean-glow--2 {
   width: 26vw; height: 26vw;
   min-width: 320px; min-height: 320px; max-width: 480px; max-height: 480px;
-  background: radial-gradient(circle, rgba(255, 215, 106, 0.16), transparent 70%);
+  background: radial-gradient(circle, rgba(255, 146, 190, 0.16), transparent 70%);
   top: 42%; right: -8%;
   animation: oceanGlowDrift2 28s var(--ease-in-out) infinite;
 }
@@ -53,7 +53,7 @@
 .ocean-glow--3 {
   width: 24vw; height: 24vw;
   min-width: 280px; min-height: 280px; max-width: 440px; max-height: 440px;
-  background: radial-gradient(circle, rgba(201, 168, 240, 0.2), transparent 70%);
+  background: radial-gradient(circle, rgba(255, 170, 205, 0.2), transparent 70%);
   bottom: 6%; left: 22%;
   animation: oceanGlowDrift3 20s var(--ease-in-out) infinite;
 }
@@ -84,7 +84,7 @@
   top: -12%;
   width: clamp(120px, 11vw, 200px);
   height: 145%;
-  background: linear-gradient(180deg, rgba(248, 243, 252, 0.09), rgba(201, 168, 240, 0.03) 55%, transparent 80%);
+  background: linear-gradient(180deg, rgba(255, 245, 249, 0.09), rgba(255, 170, 205, 0.03) 55%, transparent 80%);
   filter: blur(22px);
   transform-origin: top center;
   will-change: transform, opacity;
@@ -216,9 +216,9 @@ main {
 .seam svg { width: 100%; height: 100%; display: block; overflow: visible; }
 .seam__fill { fill: var(--c-seam-mid); }
 .seam__crest {
-  stroke: rgba(201, 168, 240, 0.4);
+  stroke: rgba(255, 170, 205, 0.4);
   stroke-width: 1.5;
-  filter: drop-shadow(0 0 4px rgba(155, 93, 229, 0.35));
+  filter: drop-shadow(0 0 4px rgba(232, 93, 150, 0.35));
 }
 .seam--mid .seam__fill { fill: var(--c-seam-mid); }
 .seam--deep .seam__fill { fill: var(--c-seam-deep); }
@@ -273,7 +273,7 @@ main {
 .cta-btn--ghost:hover {
   border-color: var(--c-panel-border-hover);
   color: var(--c-bio-cyan-soft);
-  background: rgba(201, 168, 240, 0.05);
+  background: rgba(255, 170, 205, 0.05);
   box-shadow: var(--shadow-glow-cyan);
 }
 .cta-btn--ghost:hover .cta-btn__icon { transform: translateY(-2px); }

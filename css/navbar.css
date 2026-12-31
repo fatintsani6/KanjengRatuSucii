@@ -89,7 +89,7 @@
 }
 .navbar__link.is-active::after {
   width: 100%;
-  box-shadow: 0 0 10px rgba(155, 93, 229, 0.7);
+  box-shadow: 0 0 10px rgba(232, 93, 150, 0.7);
 }
 
 .navbar__actions {

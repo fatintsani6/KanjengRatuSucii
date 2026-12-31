@@ -120,7 +120,7 @@ html { scrollbar-color: var(--c-bio-cyan) var(--c-abyss); scrollbar-width: thin;
   left: -24px;
   width: 48px;
   height: 48px;
-  background: radial-gradient(circle, rgba(155,93,229,0.4) 0%, transparent 60%);
+  background: radial-gradient(circle, rgba(232, 93, 150,0.4) 0%, transparent 60%);
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999;
@@ -138,7 +138,7 @@ html { scrollbar-color: var(--c-bio-cyan) var(--c-abyss); scrollbar-width: thin;
   height: 64px;
   top: -32px;
   left: -32px;
-  background: radial-gradient(circle, rgba(255,215,106,0.3) 0%, transparent 60%);
+  background: radial-gradient(circle, rgba(255, 146, 190,0.3) 0%, transparent 60%);
 }
 
 /* Fallback for touch devices */
