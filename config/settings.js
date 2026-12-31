@@ -14,13 +14,13 @@
    1. PIN MASUK
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    PIN 4–6 angka yang harus diketik tamu untuk membuka website.  */
-const WEBSITE_PIN = "1111";              // ← GANTI PIN
+const WEBSITE_PIN = "2903";              // ← GANTI PIN
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    2. NAMA PENERIMA
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    Nama yang muncul di halaman utama (hero).                      */
-const RECIPIENT_NAME = "Nabila";           // ← GANTI NAMA
+const RECIPIENT_NAME = "Queen Suci";           // ← GANTI NAMA
 
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -31,8 +31,8 @@ const RECIPIENT_NAME = "Nabila";           // ← GANTI NAMA
    Lalu ganti judul dan nama artis di bawah ini.                  */
 const MUSIC_TRACKS = [
   {
-    title:  "Masa ini, Nanti, Dan Masa Indah Lainnya",             // ← GANTI JUDUL LAGU
-    artist: "Nuca",                   // ← GANTI NAMA ARTIS
+    title:  "You Stole the Show",             // ← GANTI JUDUL LAGU
+    artist: "Sienna Spiro",                   // ← GANTI NAMA ARTIS
     src:    "assets/music/song1.mp3",    //   (nama file mp3 — jangan diubah kecuali nama filenya beda)
     cover:  "assets/music/song1.jpeg",   //   (nama file cover — jangan diubah kecuali nama filenya beda)
     startTime: 0,                           // ← MULAI DARI DETIK KE BERAPA
@@ -65,7 +65,7 @@ const LETTER_PARAGRAPHS = [
 "okay so i kinda wanted to send this the way old sailors used to send word home — sealed up, set adrift, and just trusting it'd find its way to you somehow. kayak sebuah pesan kecil yang dilepas ke lautan dan berharap akhirnya sampai tepat ke orang yang dituju.",
 "ngl today's literally your day. i hope it feels exactly like that: unrushed, warm, and full of all the lil good things. semoga hari ini berjalan pelan, nyaman, dan dipenuhi hal-hal kecil yang bikin kamu senyum. you deserve every single bit of it, no cap.",
 "thank you for being the kind of person whose presence makes even the most ordinary days feel worth remembering. like fr, kehadiran kamu tuh punya cara sendiri buat bikin hari yang biasa aja jadi terasa spesial. this lil corner of the internet is just my small way of saying that.",
-"however you spend today, i just hope you're surrounded by people who love you just as much as i do, if not more. semoga hari ini penuh sama orang-orang yang tulus sayang sama kamu dan bikin kamu ngerasa dicintai. happy birthday, my favorite person ever."
+"however you spend today, i just hope you're surrounded by people who love you just as much as i do, if not more. semoga hari ini penuh sama orang-orang yang tulus sayang sama kamu dan bikin kamu ngerasa dicintai. happy new year, my favorite person ever."
 
 ];
 
@@ -114,7 +114,7 @@ const WISHES = [
   { icon: "star",    text: "may every lil wish kamu pelan-pelan come true, exactly when you need it the most, no cap." },
   { icon: "compass", text: "wherever this year takes you, i hope kamu selalu find your way back to the people who genuinely care and adore you." },
   { icon: "anchor",  text: "stay grounded, stay grateful, and tbh tetap jadi kamu yang sekarang — beautiful in your own way, always." },
-  { icon: "heart",   text: "happy birthday istg — cheers buat another year penuh memories yang bakal selalu worth keeping." },
+  { icon: "heart",   text: "happy new year istg — cheers buat another year penuh memories yang bakal selalu worth keeping." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
