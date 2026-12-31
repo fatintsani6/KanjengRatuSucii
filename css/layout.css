@@ -243,7 +243,7 @@ main {
   gap: 0.55rem;
   padding: 1rem 1.85rem;
   border-radius: var(--radius-pill);
-  background: linear-gradient(135deg, var(--c-bio-cyan), #7c3fc4);
+  background: linear-gradient(135deg, var(--c-bio-cyan), #c52b70);
   color: var(--c-abyss);
   font-weight: 600;
   font-size: 0.98rem;

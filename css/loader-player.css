@@ -89,7 +89,7 @@
 /* ── Card utama ──────────────────────────────────────────── */
 .music-player__card {
   width: 100%;
-  background: rgba(18, 9, 30, 0.90);
+  background: rgba(36, 8, 22, 0.90);
   border: 1px solid rgba(255,255,255,0.09);
   border-radius: 18px;
   backdrop-filter: blur(20px) saturate(160%);
@@ -150,7 +150,7 @@
 .music-player__artist {
   font-size: 0.62rem;
   font-weight: 600;
-  color: var(--c-bio-cyan-soft, #be8ceb);
+  color: var(--c-bio-cyan-soft, #f5a3c8);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -172,7 +172,7 @@
 .music-player__progress-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #b98ee0, #8f5cd6);
+  background: linear-gradient(90deg, #f09ac0, #db5794);
   border-radius: 2px;
   transition: width 0.25s linear;
 }
@@ -248,7 +248,7 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #b98ee0, #7c4fc7);
+  background: linear-gradient(135deg, #f09ac0, #c43b80);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -282,7 +282,7 @@
 .music-player__bars span {
   width: 3px;
   height: 100%;
-  background: var(--c-bio-cyan-soft, #be8ceb);
+  background: var(--c-bio-cyan-soft, #f5a3c8);
   border-radius: 2px;
   transform-origin: bottom;
   animation: barBounce 1s ease-in-out infinite;
@@ -313,7 +313,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(18, 9, 30, 0.88);
+  background: rgba(36, 8, 22, 0.88);
   border: 1px solid rgba(255,255,255,0.12);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -321,7 +321,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--c-bio-cyan-soft, #be8ceb);
+  color: var(--c-bio-cyan-soft, #f5a3c8);
   cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
   position: relative;
@@ -354,7 +354,7 @@
 .music-player__fab-bars span {
   width: 2px;
   height: 100%;
-  background: var(--c-bio-cyan-soft, #be8ceb);
+  background: var(--c-bio-cyan-soft, #f5a3c8);
   border-radius: 1px;
   transform-origin: bottom;
   animation: barBounce 1s ease-in-out infinite;
@@ -385,7 +385,7 @@
 .music-player.is-open .music-player__fab {
   background: rgba(150, 95, 220, 0.25);
   border-color: rgba(150, 95, 220, 0.4);
-  color: #d2afeb;
+  color: #ffb8d5;
 }
 
 /* ── Mobile ──────────────────────────────────────────────── */

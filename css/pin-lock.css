@@ -266,7 +266,7 @@
   width: 100%;
   padding: 0.85rem 1.6rem;
   border-radius: var(--radius-pill);
-  background: linear-gradient(135deg, var(--c-bio-cyan), #7c3fc4);
+  background: linear-gradient(135deg, var(--c-bio-cyan), #c52b70);
   color: var(--c-abyss);
   font-weight: 600;
   font-size: 0.95rem;

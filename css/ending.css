@@ -78,7 +78,7 @@
   width: 14px;
   height: 60px;
   border-radius: 6px;
-  background: linear-gradient(180deg, #fff7e6, var(--c-bio-gold));
+  background: linear-gradient(180deg, #fff0f6, var(--c-bio-gold));
   box-shadow: inset -2px 0 4px rgba(0,0,0,0.12);
   position: relative;
   cursor: pointer;
@@ -103,7 +103,7 @@
   transform: translateX(-50%);
   width: 10px;
   height: 16px;
-  background: radial-gradient(circle, #fff7c2, var(--c-bio-gold) 70%, transparent 100%);
+  background: radial-gradient(circle, #ffe1ed, var(--c-bio-gold) 70%, transparent 100%);
   border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
   animation: flicker 1.4s ease-in-out infinite alternate;
   filter: blur(0.3px);
